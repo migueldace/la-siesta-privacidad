@@ -10,8 +10,8 @@ La siesta es un juego para Android desarrollado por **MS Llama Fria Games**. Est
 
 ## Qué guarda el juego en tu teléfono
 
-- tu progreso: los niveles terminados, las patitas que ganaste, y el desafío del día y tu racha;
-- tus opciones de sonido y vibración.
+- tu progreso: los niveles terminados, las patitas y los adornos que ganaste, y el desafío del día y tu racha;
+- tus opciones de idioma, sonido y vibración.
 
 Estos datos no llegan al desarrollador. Puedes borrar el progreso desde Opciones, y si desinstalas el juego se borra todo del teléfono.
 
@@ -38,3 +38,46 @@ Si una versión futura cambia algo de esto, por ejemplo si agrega anuncios volun
 ## Contacto
 
 Para cualquier pregunta sobre esta política: **msllamafriagames@gmail.com**
+
+---
+
+# Privacy policy — La siesta (English)
+
+*Last updated: December 30, 2026*
+
+La siesta is an Android game developed by **MS Llama Fria Games**. This policy explains what data the game uses.
+
+## Summary
+
+**La siesta does not collect, sell or share your personal data.** It has no accounts, servers, ads or tracking tools.
+
+## What the game stores on your phone
+
+- your progress: finished levels, the paws and decorations you've won, the daily challenge and your streak;
+- your language, sound and vibration options.
+
+This data never reaches the developer. You can erase your progress from Options, and uninstalling the game removes everything from the phone.
+
+## Android backup
+
+If Android backup is turned on, the system may keep a copy of this data in **your own Google account**, so you can recover it if you change phones. Google handles that backup under its [Privacy Policy](https://policies.google.com/privacy), and the developer has no access to it. You can turn it off in your phone's settings.
+
+## Permissions and internet
+
+The game works offline and doesn't ask for any permission that needs your approval. It only uses the phone's vibration, which you can turn off in Options.
+
+## Google Play
+
+Google Play gives developers general statistics and, if the game crashes, technical reports, depending on what you have accepted on your phone. Google handles that data under its own policy.
+
+## Children
+
+The game collects no data from anyone, including minors.
+
+## Changes
+
+If a future version changes any of this, for example by adding optional ads or purchases, this policy will be updated before that version is published.
+
+## Contact
+
+For any question about this policy: **msllamafriagames@gmail.com**
